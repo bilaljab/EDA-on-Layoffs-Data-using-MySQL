@@ -8,7 +8,7 @@ This project showcases **advanced SQL techniques** for in-depth Exploratory Data
 
 ## Project Overview
 
-  - **Dataset:** `cleaned_layoffs.csv` — The refined dataset from the cleaning project, covering global layoffs from March 2020 to March 2023. Source: Public dataset from the tutorial.
+  - **Dataset:** `cleaned_layoffs.csv` — The refined dataset from the cleaning project (1,995 rows), covering global layoffs from March 2020 to March 2023. Source: Public dataset from the tutorial.
 
   - **Tools Used:** MySQL Workbench (or any MySQL client)
 
